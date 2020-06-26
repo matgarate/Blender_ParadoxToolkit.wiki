@@ -4,7 +4,7 @@
 
 * [Install the Addon](https://github.com/matgarate/Blender_ParadoxToolkit/wiki/Install-the-addon)
 * [Quickstart](https://github.com/matgarate/Blender_ParadoxToolkit/wiki/Quickstart)
-* [Impossible Grometry Library](https://github.com/matgarate/Blender_ParadoxToolkit/wiki/Construct-Geometry)
+* [Impossible Geometry Library](https://github.com/matgarate/Blender_ParadoxToolkit/wiki/Construct-Geometry)
 * [Camera Tools](https://github.com/matgarate/Blender_ParadoxToolkit/wiki/Camera-Tools)
 * [Illusion Tools](https://github.com/matgarate/Blender_ParadoxToolkit/wiki/Illusion-Tools)
 
