@@ -14,7 +14,7 @@ This section described the impossible objects available in the addon, and the co
 
 * Align - Camera-to-Object: Aligns the active camera rotation to match the object optical illusion.
 * Align - Object-to-Camera: Aligns the object rotation, so that the optical illusion is visible by the active camera.
-* Tilt: Rotates the object around the camera line of sight. You can get a new perspective this way.
+* Tilt: Rotates the object around the camera line of sight.
 
 
 **Illusion Alignment**
