@@ -37,3 +37,11 @@ Uses the bisect tool cut Mesh objects across the illusion plane of the active il
 * Illusion Clear - Back: Bisects the object and deletes half of the bisected mesh using the back illusion point.
 * Illusion Clear - Closest: Bisects the object and deletes half of the bisected mesh using the the closest illusion point to each selected object.
 * Illusion Clear - None: Bisects the Mesh. If you enter in edit mode you can see that new vertex were created along the illusion plane.
+
+
+
+
+** Behind the Scenes**
+
+The Illusion Tools all work by detecting the illusion points of the active illusion object. If you go the the Mesh Object Data you will notice that all illusion objects come with at least two Vertex Groups called "IllusionFront" and "IllusionBack". 
+To perform the translation operations the addon measures the distance between these two vertex groups, and moves the objects according to their separation. To perform the bisect operation, the addon measures the average location and normal of the vertex in one of the two groups, and passes this information to the native Bisect Tool from Blender.
