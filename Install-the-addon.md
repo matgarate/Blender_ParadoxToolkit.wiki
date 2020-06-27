@@ -8,7 +8,7 @@ The current version is compatible with Blender 2.8+
 **Install the addon**
 
 Open Blender and go to *Edit -> Preferences*
-
+![](https://raw.githubusercontent.com/wiki/matgarate/Blender_ParadoxToolkit/img/00_GithubDownload.png)
 
 In the *Add-ons* menu click in *Install*, search for the the ZIP file you just downloaded (it is not necessary to extract the ZIP), and click *Install Add-on*.
 
