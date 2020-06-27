@@ -36,7 +36,7 @@ First discovered by Oskar Reutersvard, and then by Penrose & Penrose (1958). It 
 ![](https://raw.githubusercontent.com/wiki/matgarate/Blender_ParadoxToolkit/img_sample/00_Triangle.png)
 
 **Penrose Stair**
-Also shown by Penrose & Penrose (1958) in the article: "Impossible objects: A special type of visual illusion", and the base shape behin "Ascending and Descending" from M.C. Escher.
+Also shown by Penrose & Penrose (1958) in the article: "Impossible objects: A special type of visual illusion", and the base shape behind "Ascending and Descending" from M.C. Escher.
 ![](https://raw.githubusercontent.com/wiki/matgarate/Blender_ParadoxToolkit/img_sample/04_Stair.png)
 
 **Reutersvard Rectangle**
