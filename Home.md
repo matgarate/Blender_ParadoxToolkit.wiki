@@ -34,7 +34,7 @@ Reading this wiki you may find some unfamiliar terms. Here I provide glossary of
 
 * **Optical Illusion**: A visual disagreement between our perception and reality.
 * **Impossible Geometry**: Geometrical objects that appear to be continuous from a certain perspective angle, but that could not be constructed as such in the real world. Therefore, impossible geometry is a type of optical illusion (e.g. Escher's Waterfall, Penrose Triangle, etc).
-* **Axonometric** Projection: A projection in which the light rays coming into the camera are all parallel. For effects of this addon, it refers to an Orthographic camera for which the rotation is restricted to the local X and Z axis.
+* **Axonometric Projection**: A projection in which the light rays coming into the camera are all parallel. For effects of this addon, it refers to an Orthographic camera for which the rotation is restricted to the local X and Z axis.
 * **Isometric Projection**: A sub-type of Axonometric Projection in which the camera (X,Y,Z) rotation is set to (54.736°, 0°, 45°). 
 This projection has the property moving 1 unit in the +X direction, 1 unit in +Y direction, and 1 unit in -Z direction, leads back to the starting point from the camera perspective. 
 * **Illusion Alignment**: Relative angle between the camera and the impossible object required to see the optical illusion. If an object has an Isometric illusion alignment, it means that it requires an isometric camera to be seen. If the object is rotated, the camera must be rotated as well to preserve their relative alignment.
