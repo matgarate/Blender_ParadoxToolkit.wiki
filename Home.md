@@ -9,3 +9,14 @@ To begin learn how to install the addon in Blender and the quickstart guide to c
 
 * [Install the Addon](https://github.com/matgarate/Blender_ParadoxToolkit/wiki/Install-the-addon)
 * [Quickstart](https://github.com/matgarate/Blender_ParadoxToolkit/wiki/Quickstart)
+
+Check the functionalities and options included in the Addon:
+
+* [Impossible Geometry Library](https://github.com/matgarate/Blender_ParadoxToolkit/wiki/Impossible-Geometry-Library)
+* [Camera Tools](https://github.com/matgarate/Blender_ParadoxToolkit/wiki/Camera-Tools)
+* [Illusion Tools](https://github.com/matgarate/Blender_ParadoxToolkit/wiki/Illusion-Tools)
+
+
+And go the the Tips and Tricks section to work your way through the world of impossible geometry.
+
+* [Tips and Tricks](https://github.com/matgarate/Blender_ParadoxToolkit/wiki/Tips-and-Tricks)
