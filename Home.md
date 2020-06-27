@@ -17,6 +17,6 @@ Check the functionalities and options included in the Addon:
 * [Illusion Tools](https://github.com/matgarate/Blender_ParadoxToolkit/wiki/Illusion-Tools)
 
 
-And go the the Tips and Tricks section to work your way through the world of impossible geometry. (Coming soon!)
+And go the the Tips and Tricks section to work your way through the world of impossible geometry. **Coming soon!**
 
 * [Tips and Tricks](https://github.com/matgarate/Blender_ParadoxToolkit/wiki/Tips-and-Tricks)
