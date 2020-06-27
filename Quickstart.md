@@ -3,7 +3,7 @@ Be sure to have the addon installed (if not, check the [installation guide](http
 
 
 1. Start a new scene in Blender.
-2. Delete **everything** on the scene (yes, even the camera and the point lamp)
+2. Delete **everything** on the scene (yes, even the camera and the point lamp).
 3. Go to the panel *Paradox Tools -> Construct Geometry*, and pick the *Penrose Triangle* from the *Illusion Object* drop down menu.
 You can adjust the *Geometry Parameters* in the left panel if you wish to vary the size and thickness of the object.
 
@@ -14,9 +14,15 @@ On the operator options, make sure that the camera alignment is set to *Isometri
 
 5. Add a sun lamp, and disable the *Shadows* option in *Lamp Properties*. You can add multiple sun lamps if you wish.
 6. Add a Principled Shader to the Penrose triangle for the penrose triangle material, and pick a background color.
-7. Hit Render.
+7. Use the Eevee Engine and hit Render.
 
 
 
 From this point onward you can use regular modeling techniques to build upon your optical illusion.
+
+
+
+
+** Advanced Techniques **
+If you wish to use a different camera alignment, rotate your impossible geometry, convert other objects into optical illusions, and use different types of lamps check the rest of this guide.
 
