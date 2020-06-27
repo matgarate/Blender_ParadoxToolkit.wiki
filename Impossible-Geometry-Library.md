@@ -32,12 +32,12 @@ This refers to the "relative angles between the camera and the illusion object t
 Here you can find the default aspect of the impossible geometry figures included in this addon. **More figures comming soon**
 
 **Penrose Triangle**
-First discovered by Oskar Reutersvard, and then by Penrose & Penrose (1958). It is also the base shape of the "Waterfall" by M.C. Escher.
 ![](https://raw.githubusercontent.com/wiki/matgarate/Blender_ParadoxToolkit/img_sample/00_Triangle.png)
+First discovered by Oskar Reutersvard, and then by Penrose & Penrose (1958). It is also the base shape of the "Waterfall" by M.C. Escher.
 
 **Penrose Stair**
-Also shown by Penrose & Penrose (1958) in the article: "Impossible objects: A special type of visual illusion", and the base shape behind "Ascending and Descending" from M.C. Escher.
 ![](https://raw.githubusercontent.com/wiki/matgarate/Blender_ParadoxToolkit/img_sample/04_Stair.png)
+Also shown by Penrose & Penrose (1958) in the article: "Impossible objects: A special type of visual illusion", and the base shape behind "Ascending and Descending" from M.C. Escher.
 
 **Reutersvard Rectangle**
 ![](https://raw.githubusercontent.com/wiki/matgarate/Blender_ParadoxToolkit/img_sample/01_Rectangle.png)
@@ -47,7 +47,7 @@ Also shown by Penrose & Penrose (1958) in the article: "Impossible objects: A sp
 
 **Impossible Cube**
 ![](https://raw.githubusercontent.com/wiki/matgarate/Blender_ParadoxToolkit/img_sample/03_Cube.png)
-
+This particular figure can only be seen from the Isometric perspective, as the illusion requires for two of the ooposing edges to be aligned.
 
 
 
