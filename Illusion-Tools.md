@@ -3,12 +3,15 @@ The Illusion Tools allow you to apply the optical illusion to other objects that
 **Usage**: Select the objects you want to manipulate. Then, add the illusion object to the selection (you can use Shift + Left click on the illusion object to do so). It is important that the illusion object is selected at last, so that it is marked as the *Active Object*
 
 
+
 **Illusion Translation**
 
 Moves the selected objects along the illusion light of sight. The objects are moved exactly by the distance between the two illusion points of the active illusion object. This operation is ideal to move small objects from one illusion point to the other.
 
 *Options* 
 * Direction: Backwards or Forward. Chose to move the object from the front illusion to the back illusion, or vice-versa.
+
+
 
 
 **Ilusion Duplicate**
@@ -20,6 +23,8 @@ Creates a duplicate of the selected objects, then applies the *Illusion Translat
 * Direction: Same as for the illusion Translation
 * Constrain Duplicate: If selected, the duplicate object will use Child-Of, Copy-Rotation, and Copy-Scale, to copy the translation, rotation, and scale of the original object.
 * Linked Duplicate: If selected, the duplicate will use the same object data as the original object. Changes in the original mesh will be reflected in the duplicate.
+
+
 
 
 **Illusion Bisect**
