@@ -1,4 +1,4 @@
-The Camera Tools panel provides functions to create an ortographic camera (which can be set to isometric or axonometric), to align your camera to an existing optical illusion, and to add the camera transform, to move object along the camera line line of sight.
+The Camera Tools panel provides functions to create an ortographic camera (which can be set to isometric or axonometric), to align your camera to the selected optical illusion, and to add the camera transform, to move object along the camera line of sight.
 
 **Axonometric Camera**
 
