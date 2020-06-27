@@ -31,7 +31,7 @@ And go the the Tips and Tricks section to work your way through the world of imp
 Reading this wiki you may find some unfamiliar terms. Here I provide glossary of common terms that we can find when working with impossible geometry.
 
 * Optical Illusion
-* Impossible Geometry: For effects of this addon, we refer to impossible geometry as geometrical objects that appear to be continuous from a certain perspective angle, but could not be constructed as such in the real world. You can find examples in the work of Penrose and Penrose (1958), the illustrations of M.C. Escher, and the collection of impossible geometry of Oskar Reutersvard. 
+* **Impossible Geometry**: For effects of this addon, we refer to impossible geometry as geometrical objects that appear to be continuous from a certain perspective angle, but could not be constructed as such in the real world. You can find examples in the work of Penrose and Penrose (1958), the illustrations of M.C. Escher, and the collection of impossible geometry of Oskar Reutersvard. 
 * Otrographic Camera
 * Isometric Perspective
 * Axonometric Perspective
