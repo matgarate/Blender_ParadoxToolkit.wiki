@@ -4,7 +4,6 @@ You can find the latest version of the addon in the [github.com/matgarate/Blende
 
 The current version is compatible with Blender 2.8+
 
-![image](https://www.dropbox.com/s/o3god6ieagymhlf/00_GithubDownload.png?dl=0)
 
 
 
