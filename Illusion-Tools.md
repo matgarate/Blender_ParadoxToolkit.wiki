@@ -3,6 +3,8 @@ The Illusion Tools allow you to apply the optical illusion to other objects that
 **Usage**: Select the objects you want to manipulate. Then, add the illusion object to the selection (you can use Shift + Left click on the illusion object to do so). It is important that the illusion object is selected at last, so that it is marked as the *Active Object*.
 
 
+***
+
 
 **Illusion Translation**
 
@@ -39,6 +41,8 @@ Uses the bisect tool cut Mesh objects across the illusion plane of the active il
 * Illusion Clear - None: Bisects the Mesh. If you enter in edit mode you can see that new vertex were created along the illusion plane.
 
 
+
+***
 
 
 **Behind the Scenes**
