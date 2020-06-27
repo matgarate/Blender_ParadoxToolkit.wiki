@@ -15,4 +15,6 @@ In the *Add-ons* menu click in *Install*, search for the the ZIP file you just d
 
 On the Addon list click on the checkbox next to the *Paradox Toolkit* and you are ready to go.
 
+If the addon was installed correctly you should see it on right sidebar under *Paradox Tools*
+
 
