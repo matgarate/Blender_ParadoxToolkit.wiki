@@ -1,5 +1,6 @@
 This section described the impossible objects available in the addon, and the common options that you can adjust upon creation.
 
+***
 
 ### Operator Options
 
@@ -24,6 +25,7 @@ This refers to the "relative angles between the camera and the illusion object t
 * Axonometric: The optical illusion will be visible from an Axonometric Camera (i.e. an ortographic camera with rotation [X°, 0°, Z°]). The user can select the X° and Z° angles.
 * Camera: It will adjust the object proportions, so that it is visible by the current camera orientation. This is different to the alignment tools from the previous section)
 
+***
 
 ### Impossible Geometry Library
 
