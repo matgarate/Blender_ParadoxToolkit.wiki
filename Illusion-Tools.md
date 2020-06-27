@@ -11,7 +11,7 @@ The Illusion Tools allow you to apply the optical illusion to other objects that
 Moves the selected objects along the illusion light of sight. The objects are moved exactly by the distance between the two illusion points of the active illusion object. This operation is ideal to move small objects from one illusion point to the other.
 
 *Options* 
-* Direction: Backwards or Forward. Chose to move the object from the front illusion to the back illusion, or vice-versa.
+* Direction: Backwards or Forward. Chose to move the object from the front illusion point to the back illusion point, or vice-versa.
 
 
 
