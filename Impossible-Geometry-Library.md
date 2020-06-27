@@ -23,7 +23,7 @@ This refers to the "relative angles between the camera and the illusion object t
 
 * Isometric: The optical illusion will be visible from an Isometric Camera (i.e. an ortographic camera with rotation [54.736°, 0°, 45°]).
 * Axonometric: The optical illusion will be visible from an Axonometric Camera (i.e. an ortographic camera with rotation [X°, 0°, Z°]). The user can select the X° and Z° angles.
-* Camera: It will adjust the object proportions, so that it is visible by the current camera orientation. This is different to the alignment tools from the previous section)
+* Camera: It will adjust the object proportions, so that it is visible by the current camera orientation. This is different to the alignment tools from the previous section.
 
 ***
 
