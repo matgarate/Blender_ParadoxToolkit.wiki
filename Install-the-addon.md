@@ -5,8 +5,6 @@ You can find the latest version of the addon in the [github.com/matgarate/Blende
 The current version is compatible with Blender 2.8+
 
 
-
-
 **Install the addon**
 
 Open Blender and go to *Edit -> Preferences*
