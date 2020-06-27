@@ -33,5 +33,6 @@ From this point onward you can use regular modeling techniques to build upon you
 
 
 **Advanced Techniques**
+
 If you wish to use a different camera alignment, rotate your impossible geometry, convert other objects into optical illusions, and use different types of lamps check the rest of this guide.
 
