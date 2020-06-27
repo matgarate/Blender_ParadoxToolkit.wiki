@@ -41,7 +41,7 @@ Uses the bisect tool cut Mesh objects across the illusion plane of the active il
 
 
 
-** Behind the Scenes**
+**Behind the Scenes**
 
 The Illusion Tools all work by detecting the illusion points of the active illusion object. If you go the the Mesh Object Data you will notice that all illusion objects come with at least two Vertex Groups called "IllusionFront" and "IllusionBack". 
 To perform the translation operations the addon measures the distance between these two vertex groups, and moves the objects according to their separation. To perform the bisect operation, the addon measures the average location and normal of the vertex in one of the two groups, and passes this information to the native Bisect Tool from Blender.
