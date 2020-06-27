@@ -1,6 +1,6 @@
 The Illusion Tools allow you to apply the optical illusion to other objects that were not created with the Paradox Toolkit Addon. This way you can include complex geometry and local lighting, while preserving the optical illusion.
 
-**Usage**: Select the objects you want to manipulate. Then, add the illusion object to the selection (you can use Shift + Left click on the illusion object to do so). It is important that the illusion object is selected at last, so that it is marked as the *Active Object*.
+**Usage**: Select the objects you want to manipulate. Then, add the illusion object to the selection (you can use Shift + Left click on the illusion object to do so). It is important that the illusion object is selected at last, so that it is marked as the *Active Object*. Notice that the illusion object must have been created with the Paradox Toolkit addon.
 
 
 ***
@@ -22,7 +22,7 @@ Creates a duplicate of the selected objects, then applies the *Illusion Translat
 
 *Options*
 
-* Direction: Same as for the illusion Translation
+* Direction: Same as for the Illusion Translation
 * Constrain Duplicate: The duplicate object will use Child-Of, Copy-Rotation, and Copy-Scale, to copy the translation, rotation, and scale of the original object.
 * Linked Duplicate: If selected, the duplicate will use the same object data as the original object. Changes in the original mesh will be reflected in the duplicate.
 
