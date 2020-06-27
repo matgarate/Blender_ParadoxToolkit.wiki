@@ -6,19 +6,15 @@ Be sure to have the addon installed (if not, check the [installation guide](http
 2. Delete **everything** on the scene (yes, even the camera and the point lamp)
 3. Go to the panel *Paradox Tools -> Construct Geometry*, and pick the *Penrose Triangle* from the *Illusion Object* drop down menu.
 
-You can adjust the *Geometry Parameters* in the left panel if you wish to vary the size and thickness of the object.
+3.1. You can adjust the *Geometry Parameters* in the left panel if you wish to vary the size and thickness of the object.
 
 
 4. Go to the panel *Paradox Tools -> Camera Tools*, and click on *Axonometric Camera*. 
 
-On the operator options, make sure that the camera alignment is set to *Isometric*, and adjust the *Orthogonal scale* to control the size of the field of view.
-
-You should now be able to see the penrose triangle illusion from the camera view. 
-
-Do not rotate the camera or the object, as the illusion is only visible from a single orientation (the Alignment Tools can be used to re-align the objects in the case is rotated).
+4.1. On the operator options, make sure that the camera alignment is set to *Isometric*, and adjust the *Orthogonal scale* to control the size of the field of view.
 
 
-5. Add a sun lamp, and under the disable the *Shadows* option in the lamp settings. You can add multiple sun lamps if you wish.
+5. Add a sun lamp, and disable the *Shadows* option in *Lamp Properties*. You can add multiple sun lamps if you wish.
 6. Add a Principled Shader to the Penrose triangle for the penrose triangle material, and pick a background color.
 7. Hit Render.
 
