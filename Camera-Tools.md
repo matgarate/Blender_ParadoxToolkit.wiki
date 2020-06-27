@@ -4,3 +4,10 @@ The Camera Tools panel provides functions to create an ortographic camera (which
 
 Creates an ortographic camera (which means that all the light rays are caster perpedicular to the camera). In the ortographic perspective, parallel lines do not converge to a vanishing point, and therefore there is no perception of distance.
 
+*Axonometric Camera Options*
+
+* Set Active Camera: By default the new camera becomes the active camera upon creation.
+* Orthographic Scale: Size of the camera field of view.
+* Camera Alignment: Isometric or Axonometric. 
+Isometric cameras have the following rotation values: (54.736°, 0°, 45°). 
+Axonometric cameras have variable X and Z rotations.
