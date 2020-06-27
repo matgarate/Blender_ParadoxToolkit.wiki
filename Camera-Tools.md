@@ -25,4 +25,8 @@ Select an illusion object created with the Paradox Toolkit addon. The Camera-to-
 
 Select an illusion object created with the Paradox Toolkit addon. The Object-to-Camera operator aligns the object rotation, such that the optical illusion is visible from the camera line of sight.
 
- 
+ ***
+
+**Behind the Scenes**
+
+The addon stores the *Illusion Alignment* values that where used to create an impossible object in the *Custom Properties* panel of the *Object Properties* panel. This way the addon knows what should be the relative alignment between the camera and the object in order to see the optical illusion.
