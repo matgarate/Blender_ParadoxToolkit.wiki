@@ -3,7 +3,7 @@ Welcome to the **Paradox Toolkit** wiki! The Blender Addon to create impossible 
 Here you will find the documentation on how to use the addon. 
 The wiki includes a quickstart guide to impossible geometry, the list of impossible geometry figures, and the tools to work with impossible geometry.
 
-This addon was greatly inspired by the works of M.C. Escher, Oskar Reutersvard, Penrose & Penrose (1958), and by Monument Valley, from UsTwoGames, and I hope you can use to create amazing illustrations.
+This addon was greatly inspired by the works of M.C. Escher, Oskar Reutersvard, Penrose & Penrose (1958), and by Monument Valley, from UsTwoGames, and I hope you can use it to create amazing illustrations.
 
 ***
 
