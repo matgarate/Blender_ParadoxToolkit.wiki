@@ -1,9 +1,6 @@
 ### Download the addon
 
-You can find the latest version of the addon in the [github.com/matgarate/Blender_ParadoxToolkit](https://github.com/matgarate/Blender_ParadoxToolkit), free to download. Hit the *Clone* button and *Download ZIP*.
-
-![](https://raw.githubusercontent.com/wiki/matgarate/Blender_ParadoxToolkit/img/00_GithubDownload.png)
-
+You can find the latest version of the addon in the [github.com/matgarate/Blender_ParadoxToolkit](https://github.com/matgarate/Blender_ParadoxToolkit), free to download. Hit the *Code* button and *Download ZIP*.
 
 The current version is compatible with Blender 2.8+
 
